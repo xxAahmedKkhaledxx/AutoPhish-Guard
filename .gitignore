@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+logs.csv
+data/new_phishing.csv
+data/new_legit.csv
+data/combined_updated.csv
+.DS_Store

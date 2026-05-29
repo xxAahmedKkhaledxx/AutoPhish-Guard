@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+*.log
+logs.csv
+data/new_phishing.csv
+data/new_legit.csv
+data/combined_updated.csv

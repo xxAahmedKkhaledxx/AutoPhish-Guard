@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoPhish-Gaurd</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>AutoPhish-Gaurd</h2>
+    <p id="site-url">Checking current site...</p>
+
+    <div id="result-box" class="neutral">
+      Waiting for analysis...
+    </div>
+
+    <div class="details">
+      <p><strong>Probability:</strong> <span id="probability">-</span></p>
+      <p><strong>Anomaly Score:</strong> <span id="anomaly">-</span></p>
+      <p><strong>Reason:</strong> <span id="reason">-</span></p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

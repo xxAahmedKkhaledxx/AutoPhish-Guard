@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AutoPhish-Guard",
+  "version": "1.0",
+  "description": "Detect phishing URLs using a local FastAPI backend.",
+  "permissions": ["tabs", "activeTab", "notifications", "webNavigation", "storage"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "<all_urls>"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AutoPhish-Guard"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": ["warning.html", "warning.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
